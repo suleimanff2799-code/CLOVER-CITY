@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090909"><meta name="description" content="A little something made just for Diwura.">
+  <title>For Diwura — a little something</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <main id="app">
+    <section class="scene intro active" id="intro" aria-label="Opening">
+      <div class="intro-stars"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="logo-wrap"><img src="assets/diwura-logo.png" class="brand-logo" alt="DIWURA"></div>
+      <p class="intro-caption">a little world, made just for you</p>
+      <button class="text-link" id="enterBtn">Come a little closer <span>↗</span></button>
+      <div class="intro-line"></div>
+    </section>
+
+    <section class="scene lock-scene" id="lock" aria-label="Enter the access code">
+      <div class="botanical botanical-left"></div><div class="botanical botanical-right"></div>
+      <div class="lock-card">
+        <div class="eyebrow">A PRIVATE LITTLE SURPRISE</div>
+        <div class="lock-heart" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M50 87S8 62 8 34C8 12 36 4 50 27 64 4 92 12 92 34 92 62 50 87 50 87Z"/><path d="M50 75S19 55 19 35c0-13 17-18 31-2 14-16 31-11 31 2 0 20-31 40-31 40Z"/></svg><span>♡</span></div>
+        <h1>For you, Diwura.</h1><p class="muted">Some things are better when they're just between us.</p>
+        <div class="code-dots" id="codeDots"><b></b><b></b><b></b><b></b></div>
+        <div class="keypad" id="keypad" aria-label="Passcode keypad">
+          <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button>
+          <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button>
+          <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button>
+          <span></span><button data-key="0">0</button><button data-key="back" aria-label="Delete">⌫</button>
+        </div>
+        <p class="code-hint" id="codeHint">A four-digit secret</p>
+      </div>
+      <p class="bottom-note">TAKE YOUR TIME · THERE'S NO RUSH</p>
+    </section>
+
+    <section class="scene garden-scene" id="garden" aria-label="A little garden">
+      <div class="garden-top"><span class="eyebrow">01 / A LITTLE GARDEN</span><span class="tiny-mark">D<span>♡</span></span></div>
+      <div class="garden-copy"><p class="script">I picked these for you</p><h2>Something pretty<br><em>for someone pretty.</em></h2><p class="muted">A little bloom, picked just for you.</p></div>
+      <div class="garden-pin-card"><span class="eyebrow">ONE MORE LITTLE KEY</span><div class="garden-dots" id="gardenDots"><b></b><b></b><b></b><b></b></div><div class="garden-keypad"><button data-garden-key="1">1</button><button data-garden-key="2">2</button><button data-garden-key="3">3</button><button data-garden-key="4">4</button><button data-garden-key="5">5</button><button data-garden-key="6">6</button><button data-garden-key="7">7</button><button data-garden-key="8">8</button><button data-garden-key="9">9</button><span></span><button data-garden-key="0">0</button><button data-garden-key="back">⌫</button></div><p id="gardenHint">A little secret, one more time.</p></div>
+      <div class="garden-art" aria-hidden="true">
+        <div class="flower f1"><i></i></div><div class="flower f2"><i></i></div><div class="flower f3"><i></i></div><div class="flower f4"><i></i></div><div class="flower f5"><i></i></div><div class="flower f6"><i></i></div>
+        <div class="leaf l1"></div><div class="leaf l2"></div><div class="leaf l3"></div><div class="leaf l4"></div>
+        <div class="petal-fall p1"></div><div class="petal-fall p2"></div><div class="petal-fall p3"></div><div class="petal-fall p4"></div>
+      </div>
+      <button class="next-button" id="gardenNext" data-next="music" disabled>There's more <span>→</span></button>
+      <div class="progress"><i class="done"></i><i></i><i></i></div>
+    </section>
+
+    <section class="scene music-scene" id="music" aria-label="Songs for you">
+      <div class="section-head"><span class="eyebrow">02 / THE SOUNDTRACK</span><span class="tiny-mark">D<span>♡</span></span></div>
+      <div class="music-layout">
+        <div class="music-intro"><p class="script">A song I wanted to share</p><h2>Songs<br><em>for you.</em></h2><p class="muted">Some songs just feel like a person. This one made me think of you.</p>
+          <div class="liner-note"><span>LINER NOTE</span><p>Two songs that sound like us. Press play and think of me, Diwura.</p></div>
+          <div class="memory-actions"><button class="soft-action" id="bouquetBtn">Your bouquet <span>♡</span></button><button class="soft-action" id="galleryBtn">Little memories <span>↗</span></button></div>
+        </div>
+        <div class="cassette-area">
+          <div class="cassette" id="cassette"><div class="cassette-label"><span class="cassette-small">SIDE A · A LITTLE FEELING</span><strong>songs for you</strong><div class="tape-window"><div class="reel"><i></i></div><div class="tape-band"></div><div class="reel"><i></i></div></div><div class="cassette-flower">✿</div></div><div class="cassette-holes"><i></i><i></i><i></i><i></i></div></div>
+          <div class="track"><div><span class="track-number">01</span><div><strong>Blame U</strong><small>Odeal</small></div></div><button id="playBtn" class="play-button" aria-label="Play song">▶</button></div>
+          <div class="player"><div class="player-meta"><span id="playState">READY WHEN YOU ARE</span><span id="timeLabel">0:00</span></div><input id="seek" type="range" min="0" max="100" value="0" aria-label="Song progress"><div class="player-controls"><button id="backSong" aria-label="Restart">↺</button><button id="mainPlay" aria-label="Play or pause">▶</button><label>VOL <input id="volume" type="range" min="0" max="1" step="0.01" value="0.75"></label></div></div>
+          <audio id="song" preload="metadata" src="assets/blame-u.mp3"></audio>
+        </div>
+      </div>
+      <div class="gift-overlay" id="bouquetOverlay" aria-hidden="true">
+        <button class="overlay-close" data-close="bouquetOverlay" aria-label="Close">×</button>
+        <div class="gift-card bouquet-card"><span class="eyebrow">A LITTLE SOMETHING</span><h3>Your bouquet</h3><p class="muted">Picked with you in mind.</p><div class="bouquet-art" aria-hidden="true"><span>🌹</span><span>🌸</span><span>🌹</span><span>🌷</span><span>🌹</span></div><p class="bouquet-caption">For Diwura, always.</p></div>
+      </div>
+      <div class="gift-overlay" id="galleryOverlay" aria-hidden="true">
+        <button class="overlay-close" data-close="galleryOverlay" aria-label="Close">×</button>
+        <div class="gift-card gallery-card"><span class="eyebrow">A FEW LITTLE MOMENTS</span><h3>Her, in a thousand ways.</h3><div class="memory-grid"><figure><img src="assets/diwura-photo.jpg" alt="Diwura"><figcaption>one of one ♡</figcaption></figure><div class="memory-note">If I could keep a moment, I'd keep the ones that make me smile because of you.</div></div></div>
+      </div>
+      <button class="next-button" data-next="letter">One more thing <span>→</span></button><div class="progress"><i class="done"></i><i class="done"></i><i></i></div>
+    </section>
+
+    <section class="scene letter-scene" id="letter" aria-label="A letter for Diwura">
+      <div class="section-head"><span class="eyebrow">03 / FROM MY HEART</span><span class="tiny-mark">D<span>♡</span></span></div>
+      <div class="letter-wrap"><div class="letter-top"><span>JUST FOR YOU</span><span>♡</span></div><p class="letter-script">A little note...</p>
+        <div class="letter-body" id="letterBody">Hii mommyy🥹🥹..
+U wanted something cute rii?😭
+Mmmm.. okay, I love uu😭💐
+.like alot🧎‍♂️🥲
+Ive always wondered what it feels like to hug u🧎‍♂️.. and yeah, i get jealous whenever I see u hug..ehmm what's his name..that big smile's friend..  i think oyinda ..abhi Xavage .. either one sha😭😭..
+..not just hugs🥲🥲 I've also imagined kissing u 🧎‍♂️..
+I sentenced u to be mine with immediate effect rii?😭🤭
+I think these are the tops of my to-do list with u🥹❤️
+So mommmyyy🥹
+What do u say???🥹🧎‍♂️
+
+     Love Suleiman🧎‍♂️.</div>
+        <div class="letter-footer">SEALED WITH A LITTLE COURAGE <span>♡</span></div>
+      </div>
+      <button class="next-button" data-next="portrait">I have one last thing <span>→</span></button><div class="progress"><i class="done"></i><i class="done"></i><i class="done"></i></div>
+    </section>
+
+    <section class="scene portrait-scene" id="portrait" aria-label="A final surprise">
+      <div class="portrait-glow"></div><div class="portrait-copy"><p class="script">and, of course...</p><h2>the girl<br><em>behind it all.</em></h2></div>
+      <div class="portrait-frame"><div class="portrait-mat"><img src="assets/diwura-photo.jpg" alt="Diwura" class="portrait-img"><span class="photo-caption">DIWURA · ONE OF ONE</span></div></div>
+      <p class="final-line">I hope this made you smile. <span>♡</span></p>
+      <button class="replay" id="replayBtn">Start again ↗</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body></html>
